@@ -28,6 +28,8 @@ from trace_utils import initDataModel
 from utils import checkPath, getDirPath, getFileName, getPWD, getTraceType
 
 
+import utils.transport
+import utils.session
 def memory_report(path):
     dirPath = getDirPath(path)
     name = getFileName(path)
